@@ -15,7 +15,7 @@ services:
         - action: restart
           path: ./build
         - action: restart
-          path: ./docker-compose.yaml
+          path: ./docker-compose.yml
 
   watcher:
     image: ghcr.io/astral-sh/uv:python3.14-alpine
@@ -32,4 +32,4 @@ services:
         - action: restart
           path: ./git-hooks/
         - action: restart
-          path: ./docker-compose.yaml
+          path: ./docker-compose.yml
