@@ -6,6 +6,9 @@ services:
     ports:
       - "4000:4000"
     container_name: honig.net
+    # Repository for site.github metadata (no .git in the container)
+    environment:
+      PAGES_REPO_NWO: jchonig/honig.net
     command: jekyll serve --watch --drafts --incremental --host 0.0.0.0
     develop:
       watch:
